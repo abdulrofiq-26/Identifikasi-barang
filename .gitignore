@@ -1,0 +1,47 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+*.env
+
+# Google Cloud credentials (JANGAN di-push!)
+*.json
+!package.json
+!package-lock.json
+
+# TensorFlow / Model files
+*.h5
+*.hdf5
+*.tflite
+*.pb
+saved_model/
+*.ckpt*
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
